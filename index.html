@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>신문사설 검색 - Editorial Search</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="background-glob"></div>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-newspaper"></i>
+                <h1>Kim Hong-jin's <span>Insight Search</span></h1>
+            </div>
+            <p class="subtitle">신문사설에서 통찰을 발견하세요.</p>
+        </header>
+
+        <main>
+            <div class="search-section">
+                <div class="search-bar-container">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="searchInput" placeholder="검색어를 입력하세요 (예: 반도체, 인구, 미래)..." autocomplete="off">
+                    <button id="searchBtn">검색</button>
+                </div>
+
+                <div class="filter-container">
+                    <span class="filter-label">검색 기준:</span>
+                    <label class="filter-chip active">
+                        <input type="checkbox" name="filter" value="all" checked>
+                        <span>전체</span>
+                    </label>
+                    <label class="filter-chip">
+                        <input type="checkbox" name="filter" value="author">
+                        <span>작성자</span>
+                    </label>
+                    <label class="filter-chip">
+                        <input type="checkbox" name="filter" value="background">
+                        <span>배경</span>
+                    </label>
+                    <label class="filter-chip">
+                        <input type="checkbox" name="filter" value="evidence">
+                        <span>근거</span>
+                    </label>
+                    <label class="filter-chip">
+                        <input type="checkbox" name="filter" value="fact">
+                        <span>사실</span>
+                    </label>
+                </div>
+            </div>
+
+            <div id="resultsArea" class="results-grid">
+                <!-- 결과 카드가 여기에 렌더링 됩니다 -->
+                <div class="empty-state">
+                    <i class="fa-regular fa-lightbulb"></i>
+                    <p>키워드를 입력하여 관련 사설을 찾아보세요.</p>
+                    <div class="keywords">
+                        <span>#인공지능</span>
+                        <span>#저출산</span>
+                        <span>#경제</span>
+                        <span>#기후위기</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2024 Digital Library Editorial Search. Powered by XML Data.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
